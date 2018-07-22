@@ -1,14 +1,20 @@
 ## Result
 
 ```
-- The sink specialinvoke $r1.<omuomugin.io.exprmentsandbox.model.Task: void <init>(java.lang.String,boolean,java.lang.String,java.lang.String)>("name", 1, $r2, "comment") in method <omuomugin.io.exprmentsandbox.datasource.MockCreator: omuomugin.io.exprmentsandbox.model.Task createNull()> was called with values from the following sources:
-- - $r2 = staticinvoke <omuomugin.io.exprmentsandbox.expr.ExprUtilKt: java.lang.String assignNull()>() in method <omuomugin.io.exprmentsandbox.datasource.MockCreator: omuomugin.io.exprmentsandbox.model.Task createNull()>
+- The sink specialinvoke $r0.<omuomugin.io.exprmentsandbox.MainActivity: void dummyPrint2(java.lang.String)>($r3) in method <omuomugin.io.exprmentsandbox.MainActivity: void onCreate(android.os.Bundle)> was called with values from the following sources:
+- - $r3 = staticinvoke <omuomugin.io.exprmentsandbox.expr.ExprUtilKt: java.lang.String assignNull()>() in method <omuomugin.io.exprmentsandbox.MainActivity: void onCreate(android.os.Bundle)>
 
-- The sink specialinvoke $r0.<omuomugin.io.exprmentsandbox.MainActivity: void dummyPrint5(java.lang.String)>($r4) in method <omuomugin.io.exprmentsandbox.MainActivity: void onCreate(android.os.Bundle)> was called with values from the following sources:
-- - $r4 = staticinvoke <omuomugin.io.exprmentsandbox.expr.ExprUtilKt: java.lang.String assignNull()>() in method <omuomugin.io.exprmentsandbox.MainActivity: void onCreate(android.os.Bundle)>
+- The sink specialinvoke $r0.<omuomugin.io.exprmentsandbox.MainActivity: void dummyPrint3(java.lang.String)>($r3) in method <omuomugin.io.exprmentsandbox.MainActivity: void onCreate(android.os.Bundle)> was called with values from the following sources:
+- - $r3 = staticinvoke <omuomugin.io.exprmentsandbox.expr.ExprUtilKt: java.lang.String assignNull()>() in method <omuomugin.io.exprmentsandbox.MainActivity: void onCreate(android.os.Bundle)>
 
-- The sink specialinvoke $r0.<omuomugin.io.exprmentsandbox.MainActivity: void dummyPrint6(java.lang.String)>($r4) in method <omuomugin.io.exprmentsandbox.MainActivity: void onCreate(android.os.Bundle)> was called with values from the following sources:
-- - $r4 = staticinvoke <omuomugin.io.exprmentsandbox.expr.ExprUtilKt: java.lang.String assignNull()>() in method <omuomugin.io.exprmentsandbox.MainActivity: void onCreate(android.os.Bundle)>
+- The sink $r3 = virtualinvoke $r2.<omuomugin.io.exprmentsandbox.model.Task: java.lang.String getComment()>() in method <omuomugin.io.exprmentsandbox.MainActivity: void onCreate(android.os.Bundle)> was called with values from the following sources:
+- - $r3 = staticinvoke <omuomugin.io.exprmentsandbox.expr.ExprUtilKt: java.lang.String assignNull()>() in method <omuomugin.io.exprmentsandbox.MainActivity: void onCreate(android.os.Bundle)>
+
+- The sink virtualinvoke $r2.<omuomugin.io.exprmentsandbox.model.Task: void setComment(java.lang.String)>($r3) in method <omuomugin.io.exprmentsandbox.MainActivity: void onCreate(android.os.Bundle)> was called with values from the following sources:
+- - $r3 = staticinvoke <omuomugin.io.exprmentsandbox.expr.ExprUtilKt: java.lang.String assignNull()>() in method <omuomugin.io.exprmentsandbox.MainActivity: void onCreate(android.os.Bundle)>
+
+- The sink specialinvoke $r0.<omuomugin.io.exprmentsandbox.MainActivity: void dummyPrint(java.lang.String)>($r3) in method <omuomugin.io.exprmentsandbox.MainActivity: void onCreate(android.os.Bundle)> was called with values from the following sources:
+- - $r3 = staticinvoke <omuomugin.io.exprmentsandbox.expr.ExprUtilKt: java.lang.String assignNull()>() in method <omuomugin.io.exprmentsandbox.MainActivity: void onCreate(android.os.Bundle)>
 ```
 
 ## Target Code
@@ -35,35 +41,35 @@ propagate(D sourceVal, N target, D targetVal,
 ## CallSites
 1. 
 ```
-sourceVal : zero(null_type) <+length> | >>
-target : $r2 = staticinvoke <omuomugin.io.exprmentsandbox.expr.ExprUtilKt: java.lang.String assignNull()>()
-targetVal : zero(null_type) <+length> | >>
+sourceVal : 
+target : 
+targetVal : 
 ```
 
 2. 
 ```
-sourceVal : zero(null_type) <+length> | >>
-target : $r4 = staticinvoke <omuomugin.io.exprmentsandbox.expr.ExprUtilKt: java.lang.String assignNull()>()
-targetVal : zero(null_type) <+length> | >>
+sourceVal : 
+target : 
+targetVal : 
 ```
 
 3. 
 ```
-sourceVal : zero(null_type) <+length> | >>
-target : specialinvoke $r0.<omuomugin.io.exprmentsandbox.MainActivity: void dummyPrint5(java.lang.String)>($r4)
-targetVal : $r4(java.lang.String) * <+length> | >>
+sourceVal : 
+target : 
+targetVal : 
 ```
 
 4. 
 ```
-sourceVal : zero(null_type) <+length> | >>
-target : specialinvoke $r0.<omuomugin.io.exprmentsandbox.MainActivity: void dummyPrint6(java.lang.String)>($r4)
-targetVal : $r4(java.lang.String) * <+length> | >>
+sourceVal : 
+target : 
+targetVal : 
 ```
 
 5. 
 ```
-sourceVal : zero(null_type) <+length> | >>
-target : return
-targetVal : return
+sourceVal : 
+target : 
+targetVal : 
 ```
