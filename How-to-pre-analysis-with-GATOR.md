@@ -12,3 +12,4 @@ export ANDROID_SDK=$ANDROID_HOME
 ./gator a -p abc.apk -client GUIHierarchyPrinterClient -cp print2stdout
 ```
 
+## add result to targets/ccfg.xml
