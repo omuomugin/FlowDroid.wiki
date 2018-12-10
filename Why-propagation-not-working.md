@@ -22,4 +22,5 @@ void dummyMethod2(String str){
 And it does not seem to propagate to dummyMethod2() and only reports sink for dummyMethod1().
 Is this expected behavior? or is there any options to enable this?
 
+Related Issue
 https://github.com/secure-software-engineering/FlowDroid/issues/19
