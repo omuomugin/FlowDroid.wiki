@@ -40,5 +40,6 @@ withとの比較の検出漏れ :
 
 この規模では、
 `[Service Thread] WARN soot.jimple.infoflow.memory.FlowDroidMemoryWatcher - Running out of memory, solvers terminated`
-[Service Thread] INFO soot.jimple.infoflow.memory.MemoryWarningSystem - Triggering memory warning at 2654 MB (2654 MB in tenured gen)...
+`[Service Thread] INFO soot.jimple.infoflow.memory.MemoryWarningSystem - Triggering memory warning at 2654 MB (2654 MB in tenured gen)...`
+
 が出てしまう
