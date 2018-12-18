@@ -30,10 +30,10 @@ pre analysis解析時間 :
 
 ## Without Meta
 ```
-Nullability Number :
+Nullability Number : 875, 874, 888
 正解 : 
 誤検出 : 
-memory consumption : 
+memory consumption : (3329.987448, 3329.768992, 3380.837704)
 withとの比較の検出漏れ : 
-解析時間 : 
+解析時間 : (991.62170399, 1065.10155212, 1126.739201683)
 ```
