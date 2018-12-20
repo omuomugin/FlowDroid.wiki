@@ -17,20 +17,24 @@ SUM:                            38            345             79           1878
 # Result
 ## With Meta
 ```
-Nullability Number : 
+Nullability Number : 31
 正解 : 
 誤検出 : 
-memory consumption : 
-平均解析時間 : 
-pre analysis解析時間 : 
+memory consumption : 107.3307013333 MB (106.855224, 107.800112, 107.336768)
+平均解析時間 : 4.016240835 sec (3.996183774, 4.106973401, 3.94556533)
+pre analysis解析時間 : 5.025867 sec (0.161232559 + 4.333553837, 0.162579101 + 4.878511175, 0.179694186 + 5.362030142)
 ```
 
 ## Without Meta
 ```
-Nullability Number :
+Nullability Number : 40
 正解 : 
 誤検出 : 
-memory consumption : 
+memory consumption : 291.3060826667 MB (292.023184, 287.104064, 294.791)
 withとの比較の検出漏れ : 
-解析時間 : 
+解析時間 : 4.6662999677 sec (4.771602541, 4.526932658, 4.700364704)
 ```
+
+## 考察
+正しくエッジをつないだことによって誤検出が減るといういい例になった
+これは、FlowDroidが全てのイベント呼び出しをトップでしてしまっているために起こっていた
