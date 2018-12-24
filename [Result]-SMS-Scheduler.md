@@ -17,7 +17,7 @@ SUM:                            38            345             79           1878
 # Result
 ## With Meta
 ```
-Nullability Number : 31
+Nullability Number : 33
 正解 : 
 誤検出 : 
 memory consumption : 107.3307013333 MB (106.855224, 107.800112, 107.336768)
@@ -27,7 +27,7 @@ pre analysis解析時間 : 5.025867 sec (0.161232559 + 4.333553837, 0.162579101 
 
 ## Without Meta
 ```
-Nullability Number : 40
+Nullability Number : 42
 正解 : 
 誤検出 : 
 memory consumption : 291.3060826667 MB (292.023184, 287.104064, 294.791)
