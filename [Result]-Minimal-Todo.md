@@ -46,10 +46,10 @@ memory consumption :
 
 ## RQ4
 ```
-Nullability Number : 
+Nullability Number : RQ2と同じ
 正解 : 
 誤検出 : 
-memory consumption : 
-平均解析時間 : 
+memory consumption : (1193.173984 + 1282.137256 + 1250.422272)
+平均解析時間 : (30.61055784 + 35.57985371 + 30.339205065)
 pre analysis解析時間 : RQ2と同じ
 ```
